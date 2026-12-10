@@ -15,6 +15,6 @@
     "test:browser": "playwright test",
     "check": "npm run build && npm test"
   },
-  "dependencies": { "cesium": "1.147.0", "ws": "8.21.3" },
+  "dependencies": { "cesium": "1.147.0", "ws": "8.23.0" },
   "devDependencies": { "esbuild": "0.28.2", "@playwright/test": "^1.58.0" }
 }
